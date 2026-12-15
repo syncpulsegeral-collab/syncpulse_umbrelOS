@@ -1,0 +1,19 @@
+manifestVersion: 1
+id: syncpulsegeral-syncpulse
+category: files
+name: SyncPulse
+version: "3.2"
+tagline: Sincronização de ficheiros e clouds com Rclone
+icon: https://raw.githubusercontent.com/syncpulsegeral-collab/syncpulse_umbrelOS/master/syncpulsegeral-syncpulse/icon.png
+description: >-
+  SyncPulse permite gerir e sincronizar ficheiros entre o seu servidor e várias clouds usando Rclone, com deteção automática na rede local.
+developer: SyncPulse
+website: https://github.com/syncpulsegeral-collab/syncpulse
+dependencies: []
+repo: https://github.com/syncpulsegeral-collab/syncpulse
+support: https://github.com/syncpulsegeral-collab/syncpulse/issues
+port: 8181
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
