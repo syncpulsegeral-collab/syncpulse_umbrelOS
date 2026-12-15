@@ -10,4 +10,4 @@ services:
       - TZ=Europe/Lisbon
     volumes:
       - ${APP_DATA_DIR}/config:/config
-      - ${UMBREL_ROOT}/data/storage:/storage
+      - ${UMBREL_ROOT}/data/storage:/DATA   # (ou a pasta que o seu main.py abre por defeito)
