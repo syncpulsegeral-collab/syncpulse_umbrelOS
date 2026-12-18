@@ -2,7 +2,7 @@ manifestVersion: 1
 id: syncpulsegeral-syncpulse
 category: files
 name: SyncPulse
-version: "3.5"
+version: "3.4"
 tagline: Sincronização de ficheiros e clouds com Rclone
 icon: https://raw.githubusercontent.com/syncpulsegeral-collab/syncpulse_umbrelOS/master/syncpulsegeral-syncpulse/icon.png
 description: >-
