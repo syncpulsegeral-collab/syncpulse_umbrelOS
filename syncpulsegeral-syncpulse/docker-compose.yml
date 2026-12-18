@@ -2,7 +2,7 @@ version: "3.7"
 
 services:
   server:
-    image: ghcr.io/syncpulsegeral-collab/syncpulse:Version 3.5
+    image: ghcr.io/syncpulsegeral-collab/syncpulse:Version 3.4
     network_mode: host
     restart: on-failure
     stop_grace_period: 1m
