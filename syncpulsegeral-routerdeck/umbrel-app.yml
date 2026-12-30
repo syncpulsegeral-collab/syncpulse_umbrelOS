@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: <syncpulsegeral-syncpulse>
+id: syncpulsegeral-routerdeck
 category: networking
 name: RouterDeck
 version: "1.0.0"
@@ -8,13 +8,16 @@ description: >-
   Liga-te facilmente a qualquer router ou equipamento de rede (MEO, ASUS,
   TP-Link, OpenWrt, etc.) diretamente a partir do umbrelOS, com auto-login
   automático e acesso remoto seguro via Tailscale.
+releaseNotes: ""
 developer: Luis Santos
 website: https://github.com/syncpulsegeral-collab/router-deck
 dependencies: []
 repo: https://github.com/syncpulsegeral-collab/router-deck
 support: https://github.com/syncpulsegeral-collab/router-deck/issues
-port: 8080
+port: 8380
 gallery: []
 path: ""
 defaultUsername: ""
 defaultPassword: ""
+submitter: Luis Santos
+submission: https://github.com/syncpulsegeral-collab/router-deck
