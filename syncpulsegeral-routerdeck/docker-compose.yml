@@ -4,7 +4,7 @@ services:
   app_proxy:
     environment:
       # IMPORTANTE: substitui <id-da-store-app> pelo nome exato da pasta da app na tua store
-      APP_HOST: <syncpulsegeral-syncpulse>_web_1
+      APP_HOST: <syncpulsegeral>_web_1
       APP_PORT: 8080
 
   web:
