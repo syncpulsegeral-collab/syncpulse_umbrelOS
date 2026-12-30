@@ -1,0 +1,19 @@
+manifestVersion: 1
+id: syncpulsegeral-stremio
+category: media
+name: Stremio
+version: "1.0.0"
+tagline: Media center e streaming via browser
+icon: https://raw.githubusercontent.com/syncpulsegeral-collab/syncpulse_umbrelOS/master/syncpulsegeral-stremio/icon.png
+description: >-
+  Stremio Server e Web Player integrados num contentor para reproduzir diretamente pelo browser.
+developer: Stremio / tsaridas
+website: https://www.stremio.com
+dependencies: []
+repo: https://github.com/tsaridas/stremio-docker
+support: https://github.com/tsaridas/stremio-docker/issues
+port: 10470
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""

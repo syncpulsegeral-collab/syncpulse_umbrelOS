@@ -1,0 +1,17 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: syncpulsegeral-stremio_server_1
+      APP_PORT: 8080
+
+  server:
+    image: tsaridas/stremio-docker:latest
+    restart: on-failure
+    stop_grace_period: 1m
+    environment:
+      - NO_CORS=1
+      - AUTO_SERVER_URL=1
+    volumes:
+      - ${APP_DATA_DIR}/data:/root/.stremio-server
